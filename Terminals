@@ -1,0 +1,47 @@
+📝 My Terminals & When to Use Them
+
+👉 Quick Rule:
+•	Windows stuff → PowerShell
+•	Git → Git Bash (or Ubuntu if you prefer)
+•	WordPress development → Ubuntu
+•	Containers → Docker Desktop (indirectly, via commands in Ubuntu/PowerShell)
+
+________________________________________
+
+⚫ CMD (Command Prompt)
+•	Very basic Windows terminal.
+•	Rarely used these days.
+•	Use only if a tutorial specifically says "open cmd".
+________________________________________
+🔵 PowerShell
+•	Modern Windows terminal (better than CMD).
+•	Prompt looks like:
+•	PS C:\Users\Ridwan>
+•	Use for:
+o	Managing WSL (wsl -l -v, wsl --install ...)
+o	Running Windows tools (choco, system commands)
+o	Controlling Docker Desktop (docker ...)
+________________________________________
+🟢 Git Bash
+•	Comes with Git for Windows.
+•	Prompt looks like a Linux shell, but it’s not WSL.
+•	Use for:
+o	Git commands (git clone, git commit, git push).
+o	Quick Linux-like scripting without opening Ubuntu.
+________________________________________
+🐳 docker-desktop (WSL distro)
+•	Created automatically by Docker Desktop.
+•	You don’t usually open it directly.
+•	Purpose: background Linux system to run containers.
+•	Use case: Just let it run → you control Docker from PowerShell or Ubuntu.
+________________________________________
+🐧 Ubuntu (WSL)
+•	Prompt looks like:
+•	ridwan@Ridwan:/mnt/c/Users/Ridwan$
+•	Full Linux environment inside Windows.
+•	Use for:
+o	WordPress development (PHP, MySQL, Apache/Nginx).
+o	Running WP-CLI, Composer, Node.js.
+o	Learning real server environment (same as hosting servers).
+________________________________________
+
